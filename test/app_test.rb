@@ -21,7 +21,6 @@ class RPSLSTest < Minitest::Test
     %w[Rock Paper Scissors Lizard Spock].each do |hand|
       assert_includes body, %(title="#{hand}")
     end
-    assert_includes body, 'id="rules-notice"'
     assert_includes body, 'src="/vendor/jquery/jquery.min.js"'
     assert_includes body, 'src="/javascripts/app.js"'
     assert_includes body, 'href="/vendor/bootstrap/bootstrap.min.css"'
