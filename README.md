@@ -25,8 +25,8 @@ so run `npm run build` before starting the app and after changing anything in `s
 
 The page loads the rules from the URL in `RULES_API_URL`, which defaults to the
 original APIfy API (`http://apify.heroku.com/api/rpslsrules.json`). That host no
-longer resolves (Heroku's free tier ended), so with the default the game shows
-the players but never starts. Use the mock API to play and test it.
+longer resolves (Heroku's free tier ended), so with the default the game never
+starts: clicking a hand does nothing. Use the mock API to play and test it.
 
 The mock API (`mock_api.rb`) answers at `/mock/api/rpslsrules.json` in the APIfy
 JSONP shape, from `data/mock_rpslsrules.json`: 25 rows of
