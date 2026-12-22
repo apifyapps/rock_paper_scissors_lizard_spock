@@ -1,13 +1,13 @@
+!!! 5
 %html
   %head
+    %meta{charset: 'utf-8'}
+    %meta{name: 'rules-api-url', content: settings.rules_api_url}
     %title= 'Rock Paper Scissors Lizard Spock'
-    %script{type: 'text/javascript', src: '/javascripts/jquery.min.js'}
-    %script{type: 'text/javascript', src: '/javascripts/bootstrap.min.js'}
-    %script{type: 'text/javascript', src: '/javascripts/underscore-min.js'}
-    %script{type: 'text/javascript', src: '/javascripts/app.js'}
+    %script{type: 'text/javascript', src: '/vendor/jquery/jquery.min.js'}
+    %script{type: 'module', src: '/javascripts/app.js'}
     %link{rel: 'stylesheet', type: "text/css", href: '/stylesheets/styles.css'}
-    %link{rel: 'stylesheet', type: "text/css", href: '/stylesheets/bootstrap.min.css'}
-    %link{rel: 'stylesheet', type: "text/css", href: '/stylesheets/bootstrap-responsive.min.css'}
+    %link{rel: 'stylesheet', type: "text/css", href: '/vendor/bootstrap/bootstrap.min.css'}
     <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
   %body.game-content
     %fb-root
@@ -20,14 +20,16 @@
       fjs.parentNode.insertBefore(js, fjs);
       }(document, 'script', 'facebook-jssdk'));
     .container-fluid
-      .span8
-        = yield
+      .row
+        .col-md-8
+          != yield
     %footer.container-fluid
-      .span4.offset4
-        [ Built with
-        %a{href: "http://apify.heroku.com/resources/4fe15c0343ba68000100000b", target: '_blank'}
-          APIfy
-        and
-        %a{href: "http://www.image-maps.com", target: '_blank'}
-          ImageMaps
-        ]
+      .row
+        .col-md-4.offset-md-4
+          [ Built with
+          %a{href: "http://apify.heroku.com/resources/4fe15c0343ba68000100000b", target: '_blank'}
+            APIfy
+          and
+          %a{href: "http://www.image-maps.com", target: '_blank'}
+            ImageMaps
+          ]

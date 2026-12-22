@@ -1,68 +1,71 @@
 .content
   .row
-    .span8.title
+    .col-md-8.title
       Rock Paper Scissors Lizard Spock
   .row
-    .span4
-      .row.playertypes
+    .col-md-4
+      .playertypes
         &nbsp;
         %span.player1type
         %span.vs.vs_type
         %span.player2type
-      .row.playerchoices
+      .playerchoices
         &nbsp;
         %span.player1choice
         %span.vs.vs_choice
         %span.player2choice
-    .span3
-      .row.result
+    .col-md-3
+      .result
         &nbsp;
       .row
-        .span1
+        .col-auto
           <a href="https://twitter.com/share" class="twitter-share-button" data-url="http://rpslsgame.heroku.com/" data-text="Play Rock Paper Scissors Lizard Spock with Sheldon">Tweet</a>
-        .span1
+        .col-auto
           <div class="fb-like" data-href="http://rpslsgame.heroku.com" data-send="false" data-layout="button_count" data-width="450" data-show-faces="false"></div>
   .row
-    .player1score.span4.score
+    .player1score.col-md-4.score
       Player 1:
       %span.points
         0
       Points
-    .player2score.span4.score
+    .player2score.col-md-4.score
       Player 2:
       %span.points
         0
       Points
   .row
-    <img id="rpsls-map" src="/img/rpsls.jpg" usemap="#rpsls-map" border="0" alt="" />
-    <map id="rpsls-map" name="rpsls-map">
-    <area shape="rect" coords="68,160,193,284" href="#" alt="Spock" title="Spock"    />
-    <area shape="rect" coords="185,71,310,195" href="#" alt="Rock" title="Rock"    />
-    <area shape="rect" coords="305,160,430,284" href="#" alt="Paper" title="Paper"    />
-    <area shape="rect" coords="261,299,386,423" href="#" alt="Scissors" title="Scissors"    />
-    <area shape="rect" coords="113,300,238,424" href="#" alt="Lizard" title="Lizard"    />
-    </map>
+    .col-12
+      <img id="rpsls-map" src="/img/rpsls.jpg" usemap="#rpsls-map" border="0" alt="" />
+      <map id="rpsls-map" name="rpsls-map">
+      <area shape="rect" coords="68,160,193,284" href="#" alt="Spock" title="Spock"    />
+      <area shape="rect" coords="185,71,310,195" href="#" alt="Rock" title="Rock"    />
+      <area shape="rect" coords="305,160,430,284" href="#" alt="Paper" title="Paper"    />
+      <area shape="rect" coords="261,299,386,423" href="#" alt="Scissors" title="Scissors"    />
+      <area shape="rect" coords="113,300,238,424" href="#" alt="Lizard" title="Lizard"    />
+      </map>
   .row
     &nbsp;
   .row
-    %h6
-      How to Play
-    <iframe width="560" height="315" src="http://www.youtube.com/embed/fqlDc2VICZ0" frameborder="0" allowfullscreen></iframe>
+    .col-12
+      %h6
+        How to Play
+      <iframe width="560" height="315" src="http://www.youtube.com/embed/fqlDc2VICZ0" frameborder="0" allowfullscreen></iframe>
   .row
     &nbsp;
   .row
-    %h6
-      Rules
-      %a{href: "http://en.wikipedia.org/wiki/Rock-paper-scissors-lizard-Spock", target: '_blank'}
-        (Source: Wikipedia)
-    %ul
-      %li Scissors cuts Paper
-      %li Paper covers Rock
-      %li Rock crushes Lizard
-      %li Lizard poisons Spock
-      %li Spock smashes Scissors
-      %li Scissors decapitates Lizard
-      %li Lizard eats Paper
-      %li Paper disproves Spock
-      %li Spock vaporizes Rock
-      %li And as it always has, Rock crushes Scissors
+    .col-12
+      %h6
+        Rules
+        %a{href: "http://en.wikipedia.org/wiki/Rock-paper-scissors-lizard-Spock", target: '_blank'}
+          (Source: Wikipedia)
+      %ul
+        %li Scissors cuts Paper
+        %li Paper covers Rock
+        %li Rock crushes Lizard
+        %li Lizard poisons Spock
+        %li Spock smashes Scissors
+        %li Scissors decapitates Lizard
+        %li Lizard eats Paper
+        %li Paper disproves Spock
+        %li Spock vaporizes Rock
+        %li And as it always has, Rock crushes Scissors
