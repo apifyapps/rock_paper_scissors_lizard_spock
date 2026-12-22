@@ -1,4 +1,3 @@
-
 .game-content {
   font-family: Helvetica, sans-serif;
   color: #FFFFFF;
@@ -58,4 +57,11 @@
   font-size: 24px;
   color: #FF0000;
   vertical-align: middle;
+}
+
+.playertypes, .playerchoices{
+  min-height: 1.5em;
+}
+.video{
+  max-width: 560px;
 }

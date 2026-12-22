@@ -6,17 +6,10 @@ class RPSLS < Sinatra::Base
   end
 
   set :root, File.dirname(__FILE__)
+  set :stylesheets, File.join(root, 'public', 'stylesheets', 'sass')
 
-  use Sass::Plugin::Rack
-
-  configure :production do
-    use Rack::Static,
-        urls: ['/stylesheets'],
-        root: File.expand_path('../tmp', __FILE__)
-
-    Sass::Plugin.options.merge!({
-      template_location: 'public/stylesheets/sass',
-      css_location: 'tmp/stylesheets'
-      })
-  end
+  # Where the page loads the game rules from. Defaults to the original APIfy
+  # API, which is offline. Set RULES_API_URL=/mock/api/rpslsrules.json to use
+  # the mock data straight away; the page also falls back to it on its own.
+  set :rules_api_url, ENV.fetch('RULES_API_URL', 'http://apify.heroku.com/api/rpslsrules.json')
 end

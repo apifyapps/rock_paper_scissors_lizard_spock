@@ -1,0 +1,24 @@
+{
+  "name": "rock_paper_scissors_lizard_spock",
+  "private": true,
+  "description": "Front-end build for the Rock Paper Scissors Lizard Spock Sinatra app: TypeScript and vendored browser libraries.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-vendor.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check-source": "node scripts/check-source.ts"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "jquery": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/jquery": "^4.0.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

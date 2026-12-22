@@ -1,0 +1,152 @@
+[
+  {
+    "player1": "Rock",
+    "player2": "Rock",
+    "result1": "0",
+    "result2": "0"
+  },
+  {
+    "player1": "Rock",
+    "player2": "Paper",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Rock",
+    "player2": "Scissors",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Rock",
+    "player2": "Lizard",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Rock",
+    "player2": "Spock",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Paper",
+    "player2": "Rock",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Paper",
+    "player2": "Paper",
+    "result1": "0",
+    "result2": "0"
+  },
+  {
+    "player1": "Paper",
+    "player2": "Scissors",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Paper",
+    "player2": "Lizard",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Paper",
+    "player2": "Spock",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Scissors",
+    "player2": "Rock",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Scissors",
+    "player2": "Paper",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Scissors",
+    "player2": "Scissors",
+    "result1": "0",
+    "result2": "0"
+  },
+  {
+    "player1": "Scissors",
+    "player2": "Lizard",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Scissors",
+    "player2": "Spock",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Lizard",
+    "player2": "Rock",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Lizard",
+    "player2": "Paper",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Lizard",
+    "player2": "Scissors",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Lizard",
+    "player2": "Lizard",
+    "result1": "0",
+    "result2": "0"
+  },
+  {
+    "player1": "Lizard",
+    "player2": "Spock",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Spock",
+    "player2": "Rock",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Spock",
+    "player2": "Paper",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Spock",
+    "player2": "Scissors",
+    "result1": "1",
+    "result2": "0"
+  },
+  {
+    "player1": "Spock",
+    "player2": "Lizard",
+    "result1": "0",
+    "result2": "1"
+  },
+  {
+    "player1": "Spock",
+    "player2": "Spock",
+    "result1": "0",
+    "result2": "0"
+  }
+]
